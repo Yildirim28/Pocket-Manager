@@ -3,7 +3,8 @@
 A simple, free, and private expense tracker. Log your daily spending in seconds, split bills with friends and family, watch your monthly budget, and see where your money goes — all in one clean dashboard.
 
 **Live app:** https://yildirim28.github.io/Pocket-Manager/
-**Live app:** pocket-mngr28.vercel.app
+---
+**Live app:** https://pocket-mngr28.vercel.app
 
 ---
 
